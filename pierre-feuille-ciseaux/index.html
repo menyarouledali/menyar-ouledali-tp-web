@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Feuille Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Pierre - Feuille - Ciseaux</h1>
+            <p>Affrontez l'ordinateur !</p>
+        </header>
+
+        <section class="scores" aria-label="Scores">
+            <article>
+                <h2>Joueur</h2>
+                <p id="playerScore">0</p>
+            </article>
+
+            <article>
+                <h2>Ordinateur</h2>
+                <p id="computerScore">0</p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Faites votre choix</h2>
+
+            <div class="choices">
+                <button class="choice" data-choice="Pierre">
+                    ✊ Pierre
+                </button>
+
+                <button class="choice" data-choice="Feuille">
+                    ✋ Feuille
+                </button>
+
+                <button class="choice" data-choice="Ciseaux">
+                    ✌️ Ciseaux
+                </button>
+            </div>
+        </section>
+
+        <section class="result" aria-live="polite">
+            <p id="playerChoice">Votre choix : ---</p>
+            <p id="computerChoice">Ordinateur : ---</p>
+            <h2 id="result">À vous de jouer !</h2>
+        </section>
+
+        <button id="reset">Réinitialiser</button>
+    </main>
+
+</body>
+</html>
