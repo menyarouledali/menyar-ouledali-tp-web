@@ -1,0 +1,185 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    --background: #f7f3ed;
+    --surface: #ffffff;
+    --text: #342e29;
+    --accent: #865f43;
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+}
+
+body.dark {
+    --background: #1b1b1b;
+    --surface: #2b2b2b;
+    --text: #f4f0ea;
+    --accent: #dfb994;
+}
+
+header {
+    background: var(--surface);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 6%;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+section {
+    padding: 40px 0;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    min-height: 400px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 10px 0;
+}
+
+.subtitle {
+    color: var(--accent);
+}
+
+.hero img {
+    width: 260px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+h2 {
+    color: var(--accent);
+}
+
+button, .btn {
+    display: inline-block;
+    background: #865f43;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.card {
+    background: var(--surface);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0000000d;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skills {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.skills span {
+    background: var(--surface);
+    border: 1px solid var(--accent);
+    padding: 12px 20px;
+    border-radius: 20px;
+}
+
+form {
+    max-width: 600px;
+    background: var(--surface);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #999;
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text);
+}
+
+form button {
+    margin-top: 15px;
+}
+
+footer {
+    background: var(--surface);
+    padding: 25px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+}
