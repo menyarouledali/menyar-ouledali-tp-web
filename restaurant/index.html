@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Olivier - Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a class="logo" href="#accueil">L'Olivier</a>
+
+            <button id="hamburger" aria-label="Ouvrir le menu"
+                    aria-expanded="false" aria-controls="menu">☰</button>
+
+            <ul id="menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#carte">Notre carte</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <h1>Bienvenue chez L'Olivier</h1>
+            <p>Découvrez les saveurs authentiques de la Méditerranée.</p>
+            <a class="btn" href="#reservation">Réserver une table</a>
+        </section>
+
+        <section id="carte">
+            <h2>Notre carte</h2>
+
+            <div class="plats">
+                <article class="plat">
+                    <img src="images/salade.jpg" alt="Salade méditerranéenne">
+                    <h3>Salade méditerranéenne</h3>
+                    <p>Légumes frais, feta et huile d'olive.</p>
+                    <strong>18 DT</strong>
+                </article>
+
+                <article class="plat">
+                    <img src="images/poulet.jpg" alt="Poulet grillé">
+                    <h3>Poulet grillé</h3>
+                    <p>Poulet mariné accompagné de légumes.</p>
+                    <strong>28 DT</strong>
+                </article>
+
+                <article class="plat">
+                    <img src="images/pates.jpg" alt="Pâtes aux tomates">
+                    <h3>Pâtes méditerranéennes</h3>
+                    <p>Tomates fraîches, basilic et parmesan.</p>
+                    <strong>24 DT</strong>
+                </article>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>À propos de nous</h2>
+            <p>L'Olivier vous invite à découvrir une cuisine
+               méditerranéenne généreuse, préparée avec des
+               ingrédients frais, dans une ambiance chaleureuse
+               et conviviale.</p>
+        </section>
+
+        <section id="reservation">
+            <h2>Réserver une table</h2>
+
+            <form id="reservationForm" novalidate>
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" required>
+
+                <label for="date">Date de réservation</label>
+                <input type="date" id="date" required>
+
+                <label for="people">Nombre de personnes</label>
+                <input type="number" id="people" min="1" max="12" required>
+
+                <button type="submit">Réserver</button>
+
+                <p id="feedback" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <h3>L'Olivier</h3>
+        <p>Tunis, Tunisie</p>
+        <p>Contact : contact@lolivier.example</p>
+        <p>Ouvert tous les jours de 12h à 23h</p>
+        <p>© 2026 L'Olivier - Restaurant fictif</p>
+    </footer>
+
+</body>
+</html>
